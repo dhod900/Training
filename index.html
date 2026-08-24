@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="One Lap">
+<meta name="theme-color" content="#10231C">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>One Lap</title>
+<style>
+:root{
+  --turf:#10231C;
+  --turf-2:#17352A;
+  --turf-3:#1E4436;
+  --chalk:#F2EFE4;
+  --chalk-60:rgba(242,239,228,.60);
+  --chalk-38:rgba(242,239,228,.38);
+  --chalk-16:rgba(242,239,228,.16);
+  --chalk-08:rgba(242,239,228,.08);
+  --cone:#FF6A13;
+  --ochre:#C9A227;
+  --display:Futura,"Avenir Next",Avenir,"Helvetica Neue",sans-serif;
+  --body:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,sans-serif;
+  --cond:"Avenir Next Condensed","Futura Condensed","Helvetica Neue",sans-serif;
+  --pad:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--turf);
+  color:var(--chalk);
+  font-family:var(--body);
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  padding-top:env(safe-area-inset-top);
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--cone)}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:.01em}
+p{margin:0 0 .9em}
+p:last-child{margin-bottom:0}
+
+.eyebrow{
+  font-family:var(--cond);
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  font-size:12px;
+  color:var(--chalk-60);
+  font-weight:600;
+}
+.wrap{max-width:520px;margin:0 auto;padding:0 var(--pad)}
+.view{display:none;padding-bottom:120px}
+.view.on{display:block}
+
+/* ---- top bar ---- */
+.bar{
+  position:sticky;top:0;z-index:40;
+  background:var(--turf);
+  border-bottom:1px solid var(--chalk-08);
+  padding-top:env(safe-area-inset-top);
+}
+.bar-in{
+  max-width:520px;margin:0 auto;padding:12px var(--pad);
+  display:flex;align-items:center;gap:12px;
+}
+.who{display:flex;align-items:center;gap:9px;min-width:0}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--cone);flex:none}
+.who b{font-family:var(--display);font-weight:500;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .spacer{flex:1}
+.iconbtn{
+  padding:7px 11px;border:1px solid var(--chalk-16);border-radius:999px;
+  font-family:var(--cond);text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:600;
+  color:var(--chalk-60);
+}
+.iconbtn:active{background:var(--chalk-08)}
+
+/* ---- the lap ---- */
+.lap{padding:22px 0 6px;position:relative}
+.lap svg{display:block;width:100%;height:auto;overflow:visible}
+.lap-centre{
+  position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;pointer-events:none;text-align:center;
+}
+.wknum{
+  font-family:var(--cond);font-weight:600;
+  font-size:76px;line-height:.82;letter-spacing:-.02em;
+}
+.wkof{font-family:var(--cond);text-transform:uppercase;letter-spacing:.2em;font-size:11px;color:var(--chalk-38);margin-top:9px}
+.blockname{font-family:var(--display);font-size:15px;color:var(--cone);margin-top:11px}
+.lap-note{text-align:center;font-size:13px;color:var(--chalk-38);margin:2px 0 0}
+
+/* ---- session cards ---- */
+.sessions{margin-top:24px;display:flex;flex-direction:column;gap:12px}
+.card{
+  background:var(--turf-2);
+  border:1px solid var(--chalk-08);
+  border-radius:16px;
+  padding:16px;
+}
+.card.done{border-color:rgba(242,239,228,.30);background:var(--turf-3)}
+.card-top{display:flex;align-items:center;gap:12px}
+.day{font-family:var(--cond);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;color:var(--chalk-60)}
+.card.done .day{color:var(--cone)}
+.card-top .spacer{flex:1}
+.cone{
+  width:42px;height:42px;flex:none;border-radius:12px;
+  border:1px solid var(--chalk-16);
+  display:flex;align-items:center;justify-content:center;
+}
+.cone svg{width:22px;height:22px;display:block}
+.cone .fill{fill:transparent;stroke:var(--chalk-38);stroke-width:6}
+.card.done .cone{background:var(--cone);border-color:var(--cone)}
+.card.done .cone .fill{fill:var(--turf);stroke:var(--turf)}
+.cone:active{transform:scale(.94)}
+.cone{transition:transform .12s ease}
+.rx-body{margin-top:11px;font-size:15px;line-height:1.55;color:rgba(242,239,228,.86)}
+.rx-body .rx{color:var(--cone);font-weight:600}
+.short{
+  margin-top:12px;font-family:var(--cond);text-transform:uppercase;letter-spacing:.12em;
+  font-size:11px;font-weight:600;color:var(--chalk-38);
+  border:1px dashed var(--chalk-16);border-radius:999px;padding:6px 12px;
+}
+.short.on{color:var(--ochre);border-color:var(--ochre);border-style:solid}
+.focus{font-family:var(--display);font-size:22px;margin:26px 0 2px}
+.note{
+  margin-top:12px;padding:12px 14px;border-left:2px solid var(--ochre);
+  background:var(--chalk-08);border-radius:0 10px 10px 0;
+  font-size:14px;line-height:1.5;color:var(--chalk-60);
+}
+.adjust{
+  margin-top:12px;padding:12px 14px;border-radius:10px;
+  background:rgba(201,162,39,.10);border:1px solid rgba(201,162,39,.32);
+  font-size:14px;line-height:1.5;color:#EBD68A;
+}
+
+/* ---- stats ---- */
+.stats{margin-top:30px}
+.statrow{
+  display:flex;align-items:baseline;gap:12px;
+  padding:14px 0;border-bottom:1px solid var(--chalk-08);
+}
+.statrow .nm{font-family:var(--cond);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;color:var(--chalk-60);flex:1}
+.statrow .val{font-family:var(--cond);font-size:26px;font-weight:600;letter-spacing:.01em}
+.statrow .unit{font-size:12px;color:var(--chalk-38);margin-left:2px}
+.statrow .delta{font-family:var(--cond);font-size:13px;font-weight:600;color:var(--cone);min-width:56px;text-align:right}
+.statrow .delta.flat{color:var(--chalk-38)}
+.pips{display:flex;gap:3px;margin-left:8px}
+.pip{width:5px;height:5px;border-radius:50%;background:var(--cone)}
+
+/* ---- generic bits ---- */
+.btn{
+  display:block;width:100%;text-align:center;
+  padding:15px;border-radius:13px;background:var(--cone);color:#10231C;
+  font-family:var(--display);font-size:16px;font-weight:600;
+}
+.btn.ghost{background:none;border:1px solid var(--chalk-16);color:var(--chalk)}
+.btn.ghost:active{background:var(--chalk-08)}
+.btn:disabled{opacity:.35}
+.btn+.btn{margin-top:10px}
+label{display:block;margin:18px 0 7px}
+input[type=text],input[type=number],textarea,select{
+  width:100%;padding:14px;border-radius:12px;
+  background:var(--turf-2);border:1px solid var(--chalk-16);
+  color:var(--chalk);font-family:var(--body);font-size:16px;
+  -webkit-appearance:none;appearance:none;
+}
+textarea{font-family:Menlo,monospace;font-size:12px;min-height:130px;line-height:1.4}
+.swatches{display:flex;gap:12px;margin-top:8px}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid transparent}
+.sw.on{border-color:var(--chalk)}
+.seg{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.seg button{
+  padding:11px 15px;border:1px solid var(--chalk-16);border-radius:999px;
+  font-size:14px;color:var(--chalk-60);
+}
+.seg button.on{background:var(--chalk);color:var(--turf);border-color:var(--chalk)}
+
+/* ---- sheet ---- */
+.sheet{
+  position:fixed;inset:0;z-index:60;display:none;
+  background:rgba(6,14,11,.72);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.sheet.on{display:block}
+.sheet-in{
+  position:absolute;left:0;right:0;bottom:0;max-height:90%;
+  overflow-y:auto;-webkit-overflow-scrolling:touch;
+  background:var(--turf);border-radius:22px 22px 0 0;
+  border-top:1px solid var(--chalk-16);
+  padding:8px var(--pad) calc(40px + env(safe-area-inset-bottom));
+}
+.grab{width:38px;height:4px;border-radius:2px;background:var(--chalk-16);margin:8px auto 18px}
+
+/* ---- tab bar ---- */
+.tabs{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  background:rgba(16,35,28,.94);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-top:1px solid var(--chalk-08);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.tabs-in{max-width:520px;margin:0 auto;display:flex}
+.tab{
+  flex:1;padding:14px 4px 15px;
+  font-family:var(--cond);text-transform:uppercase;letter-spacing:.13em;
+  font-size:11px;font-weight:600;color:var(--chalk-38);
+}
+.tab.on{color:var(--cone)}
+
+/* ---- manual / reference ---- */
+.ref h3{font-size:19px;margin:30px 0 4px}
+.ref .eyebrow{margin-top:34px}
+.ref dl{margin:14px 0 0;padding:0}
+.ref dt{font-family:var(--cond);text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:600;color:var(--cone);margin-top:16px}
+.ref dd{margin:4px 0 0;font-size:15px;color:rgba(242,239,228,.82)}
+.tagline{font-size:15px;color:var(--chalk-60);margin-top:6px}
+.ev{display:flex;gap:10px;margin-top:14px;align-items:flex-start}
+.ev .lvl{
+  flex:none;margin-top:3px;font-family:var(--cond);text-transform:uppercase;letter-spacing:.1em;
+  font-size:10px;font-weight:600;padding:3px 8px;border-radius:999px;
+}
+.lvl.strong{background:rgba(123,227,138,.16);color:#7BE38A}
+.lvl.mid{background:rgba(201,162,39,.16);color:#DCBF57}
+.lvl.thin{background:rgba(255,106,19,.14);color:#FF9250}
+.ev p{font-size:14px;line-height:1.5;color:rgba(242,239,228,.78)}
+.links a{display:block;padding:13px 0;border-bottom:1px solid var(--chalk-08);color:var(--chalk);text-decoration:none;font-size:15px}
+.links a span{display:block;font-size:13px;color:var(--chalk-38);margin-top:1px}
+
+.hr{height:1px;background:var(--chalk-08);margin:34px 0}
+.small{font-size:13px;color:var(--chalk-38);line-height:1.55}
+.warnbox{
+  margin-top:18px;padding:14px;border-radius:12px;
+  background:rgba(255,106,19,.10);border:1px solid rgba(255,106,19,.34);
+  font-size:14px;line-height:1.55;color:#FFC49A;
+}
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(14px);
+  background:var(--chalk);color:var(--turf);padding:11px 18px;border-radius:999px;
+  font-family:var(--cond);text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:90;
+}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+:focus-visible{outline:2px solid var(--cone);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<!-- ============ FIRST RUN ============ -->
+<div id="gate" class="view on">
+  <div class="wrap" style="padding-top:44px">
+    <div class="eyebrow">Off-season 2026 / 27</div>
+    <h1 style="font-size:40px;line-height:1.05;margin-top:10px">One lap<br>of the ground</h1>
+    <p class="tagline">Thirty-one weeks, sixty-two sessions, two a week. You tick them off yourself.</p>
+
+    <div class="hr"></div>
+
+    <div class="eyebrow">Read this with a parent first</div>
+    <p class="small" style="margin-top:12px">This is not a club program and nobody official made it. It was put together by a parent from the AFL and La Trobe <b>Prep-to-Play</b> manuals, which were tested on players aged 14 and up. For younger players the effect is expected rather than proven.</p>
+    <p class="small">Two sessions a week is a limit, not a target. If club training starts, these sessions come down instead of stacking on top. Soreness a day or two after strength work is normal. Pain in a knee, shin or heel that lasts more than three days is not, so stop the jumping and see a physio.</p>
+
+    <label for="g-name">What should the app call you?</label>
+    <input type="text" id="g-name" autocomplete="off" autocapitalize="words" placeholder="First name or a nickname" maxlength="18">
+
+    <label>Pick your cone</label>
+    <div class="swatches" id="g-cols"></div>
+
+    <label>How old are you?</label>
+    <div class="seg" id="g-age">
+      <button type="button" data-v="u12">11 or under</button>
+      <button type="button" data-v="12">12</button>
+      <button type="button" data-v="13">13 or over</button>
+    </div>
+
+    <label>Training with a club at the moment?</label>
+    <div class="seg" id="g-club">
+      <button type="button" data-v="none">Not yet</button>
+      <button type="button" data-v="one">Once a week</button>
+      <button type="button" data-v="two">Twice or more</button>
+    </div>
+
+    <div style="margin-top:26px"></div>
+    <button class="btn" id="g-go" disabled>Start week 1</button>
+    <p class="small" style="margin-top:14px">Everything you type stays on this phone. Nothing is sent anywhere.</p>
+    <button class="btn ghost" id="g-restore" style="margin-top:16px">I have a backup code</button>
+    <button class="btn ghost" id="g-cancel" style="margin-top:10px;display:none">Cancel</button>
+  </div>
+</div>
+
+<!-- ============ APP ============ -->
+<div id="app" style="display:none">
+  <div class="bar">
+    <div class="bar-in">
+      <div class="who"><span class="dot" id="me-dot"></span><b id="me-name">—</b></div>
+      <div class="spacer"></div>
+      <button class="iconbtn" id="btn-settings">Settings</button>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div class="view on" id="v-home">
+    <div class="wrap">
+      <div class="lap" id="lap"></div>
+      <p class="lap-note" id="lapnote">Tap any cone to open that session</p>
+      <h2 class="focus" id="h-focus">—</h2>
+      <div class="eyebrow" id="h-when">—</div>
+      <div class="sessions" id="h-sessions"></div>
+      <div id="h-note"></div>
+
+      <div class="stats">
+        <div class="eyebrow">Your numbers</div>
+        <div id="h-stats"></div>
+        <button class="btn ghost" id="btn-addnum" style="margin-top:18px">Add today's numbers</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEKS -->
+  <div class="view" id="v-weeks"><div class="wrap" id="weeks-list" style="padding-top:20px"></div></div>
+
+  <!-- NUMBERS -->
+  <div class="view" id="v-numbers"><div class="wrap" id="numbers-body" style="padding-top:20px"></div></div>
+
+  <!-- MANUAL -->
+  <div class="view ref" id="v-manual"><div class="wrap" id="manual-body" style="padding-top:20px"></div></div>
+
+  <div class="tabs"><div class="tabs-in">
+    <button class="tab on" data-v="home">This week</button>
+    <button class="tab" data-v="weeks">All 31</button>
+    <button class="tab" data-v="numbers">Numbers</button>
+    <button class="tab" data-v="manual">Manual</button>
+  </div></div>
+</div>
+
+<div class="sheet" id="sheet"><div class="sheet-in"><div class="grab"></div><div id="sheet-body"></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const BLOCKS = [
+  {
+    idx:"Block 1",
+    name:"Groundwork",
+    when:"1 Sep to 4 Oct 2026 / weeks 1 to 5",
+    aim:"Learn the eight warm-up activities properly and get the landing shape right before adding any speed or load. Everything at option A. The manual says movement quality shifts in three to four weeks, so this block ends with a baseline test that will look better than it feels.",
+    weeks:[
+      {n:1,tue:"1 Sep",sat:"5 Sep",focus:"Learn the eight",
+        t:"Walk through all 8 warm-up activities at option A with the poster in hand. <span class='rx'>Sprints 6 &times; 20 m @ 80%, 2 min rest.</span> Strength A: Lunges 2&times;10 each side, Glute bridge 2&times;10 each side, Front plank 2&times;30 to 60 s.",
+        s:"Repeat the warm-up cold, no poster. <span class='rx'>6 &times; 20 m @ 80%.</span> Strength A. Skills: 40 weak-foot kicks, stationary, target at 15 m.",
+        note:"Do not chase intensity this week. The only goal is that she can run the warm-up herself by Saturday."},
+      {n:2,tue:"8 Sep",sat:"12 Sep",focus:"How to fall",
+        t:"Warm-up A. Add the falling and rolling technique from page 17: tuck the head, roll across the back, finish on the opposite hip. Three rolls each side. <span class='rx'>6 &times; 20 m @ 85%.</span> Strength A.",
+        s:"Warm-up A. Falling from standing, then walking. <span class='rx'>6 &times; 20 m @ 85%.</span> Strength A. Skills: weak foot to a leading target.",
+        note:"Falling well is the cheapest injury prevention in the manual and nobody teaches it."},
+      {n:3,tue:"15 Sep",sat:"19 Sep",focus:"Film the landing",
+        t:"Warm-up A. Film her jump-and-land and her one-leg stop from the front. Watch it together, look for hip and knee collapse inward. <span class='rx'>6 &times; 25 m @ 85%.</span> Strength A.",
+        s:"Warm-up A, re-film after the corrections. <span class='rx'>6 &times; 25 m.</span> Strength A. Skills: ground balls, get low behind the ball, eyes on it until secured.",
+        note:"Show her the good vs poor technique photos on page 8. Seeing her own knee collapse on video lands harder than any cue you give her."},
+      {n:4,tue:"22 Sep",sat:"26 Sep",focus:"Step up deceleration",
+        t:"Warm-up: move deceleration and change of direction to option B, hold the rest at A. <span class='rx'>6 &times; 25 m @ 90%.</span> Strength A, add a set.",
+        s:"Warm-up as Tuesday. <span class='rx'>6 &times; 25 m.</span> Strength A. Skills: weak foot on the move, kicking while running onto the ball.",
+        note:""},
+      {n:5,tue:"29 Sep",sat:"3 Oct",focus:"Baseline test",
+        t:"Full warm-up. Then test and write it down: 20 m sprint &times; 3, running vertical jump &times; 3, 20 weak-foot kicks at a target from 20 m. Strength A.",
+        s:"Warm-up. Easy skills only, her choice of drills. Strength A.",
+        note:"These four numbers are the reference point for the whole five months. Put them somewhere she can see them."}
+    ]
+  },
+  {
+    idx:"Block 2",
+    name:"Build",
+    when:"6 Oct to 6 Dec 2026 / weeks 6 to 14",
+    aim:"Nine weeks, which is exactly the six to eight the manual says muscle strength needs. Progress A to B to C across warm-up and strength, take the sprinting from acceleration through to true top speed, and layer in the four contest skills one at a time.",
+    weeks:[
+      {n:6,tue:"6 Oct",sat:"10 Oct",focus:"Warm-up to B",
+        t:"Whole warm-up to option B. <span class='rx'>Acceleration: 8 &times; 20 m from a lying start, 2 min rest.</span> Strength B: Clockface &times;3 sets each side, Hamstring bridge 2&times;10 each side, Side plank 2&times;30 to 60 s.",
+        s:"Warm-up B. <span class='rx'>8 &times; 20 m, alternate lying and standing starts.</span> Strength B. Skills: ground ball at pace, then dispose.",
+        note:"School holidays around here. Move the days to suit, keep the count at two."},
+      {n:7,tue:"13 Oct",sat:"17 Oct",focus:"Find top speed",
+        t:"Warm-up B. <span class='rx'>6 &times; 30 m, building to top speed by 30 m, 3 min rest.</span> Strength B.",
+        s:"Warm-up B. <span class='rx'>6 &times; 30 m.</span> Strength B. Skills: aerial contest approach. Run the arc, come forward at the ball, never back-pedal into a contest.",
+        note:""},
+      {n:8,tue:"20 Oct",sat:"24 Oct",focus:"Land it, mark it",
+        t:"Warm-up B. <span class='rx'>4 &times; 20 m + 4 &times; 30 m.</span> Strength B.",
+        s:"Warm-up B. <span class='rx'>6 &times; 30 m.</span> Skills: marking then landing in athletic stance, next play ready. W hands, eyes on the ball, no head turn.",
+        note:"Stiff-legged landing after a mark is the highest risk moment in her game. Coach the landing, not the mark."},
+      {n:9,tue:"27 Oct",sat:"31 Oct",focus:"Tackling technique",
+        t:"Warm-up B including the contact options. <span class='rx'>Flying 20 m: 20 m run-in then 20 m timed, &times;4, 3 min rest.</span> Strength B.",
+        s:"Warm-up B. <span class='rx'>Flying 20 m &times; 4.</span> Skills: tackling, inside shoulder, get low, quick steps, feet close, roll and drop with control, never sling.",
+        note:"Overstriding and lunging into a tackle is both an ineffective tackle and the higher-risk knee position. Same fault, two costs."},
+      {n:10,tue:"3 Nov",sat:"7 Nov",focus:"Nordics start",
+        t:"Warm-up moving to C where technique allows. <span class='rx'>6 &times; 30 m flying.</span> Strength B to C: introduce Nordic hamstring lowers 2&times;5, controlled range only, stop where she can hold it.",
+        s:"Warm-up C. <span class='rx'>6 &times; 30 m.</span> Strength as Tuesday. Skills: receiving a tackle. Get low, stay low, active feet, drive legs, arms free to dispose.",
+        note:"Expect real soreness 24 to 48 hours after the first Nordics. That is normal and the manual says so. Do not add reps because she liked them."},
+      {n:11,tue:"10 Nov",sat:"14 Nov",focus:"All at C",
+        t:"Warm-up C throughout. <span class='rx'>5 &times; 30 m at max, full 3 min recovery.</span> Strength C: Reverse Nordics 2&times;5, Nordic hamstring lowers 2&times;5, Copenhagen groin modified 2&times;10 each side.",
+        s:"Warm-up C. <span class='rx'>5 &times; 30 m.</span> Strength C. Skills: kicking accuracy at the end of the session, deliberately tired.",
+        note:""},
+      {n:12,tue:"17 Nov",sat:"21 Nov",focus:"Cut into the kick",
+        t:"Warm-up C. <span class='rx'>4 &times; 30 m + 2 &times; 40 m.</span> Strength C.",
+        s:"Warm-up C. <span class='rx'>4 &times; 30 m.</span> Skills: 45 degree cut, plant on the outside leg, then kick. Joins the ACL block to the football.",
+        note:""},
+      {n:13,tue:"24 Nov",sat:"28 Nov",focus:"Repeat speed",
+        t:"Warm-up C. <span class='rx'>Repeat sprints: 6 &times; 20 m leaving every 45 s.</span> Strength C.",
+        s:"Warm-up C. <span class='rx'>6 &times; 20 m on 45 s.</span> Skills: contested ground ball one on one with a partner, both competing.",
+        note:"First session all block where she will be genuinely puffing. Watch that technique holds when tired, and stop the block if it does not."},
+      {n:14,tue:"1 Dec",sat:"5 Dec",focus:"Retest",
+        t:"Full warm-up. Repeat the week 5 battery: 20 m sprint &times;3, running vertical jump &times;3, 20 weak-foot kicks from 20 m. Strength C.",
+        s:"Her choice. Kick to kick, a game with mates, whatever she wants. Strength C.",
+        note:"Put the two sets of numbers side by side. Nine weeks of work should be visible, and visible progress is what keeps an all-or-nothing kid going through summer."}
+    ]
+  },
+  {
+    idx:"Block 3",
+    name:"Summer hold",
+    when:"8 Dec 2026 to 17 Jan 2027 / weeks 15 to 20",
+    aim:"Nippers is at full noise, school is out, and the weather is against you. This block is deliberately smaller. One session a week is a pass. The job is to keep the strength adaptations and hand the conditioning stimulus to the surf club, not to build anything new.",
+    weeks:[
+      {n:15,tue:"8 Dec",sat:"12 Dec",focus:"Drop the volume",
+        t:"Warm-up C, strength C, then 20 minutes of kick to kick. No structured sprint block.",
+        s:"Optional. If it happens: warm-up C and strength C only.",
+        note:"Tell her explicitly that the drop is planned, not a failure. All-or-nothing kids read an unexplained reduction as being let down."},
+      {n:16,tue:"15 Dec",sat:"19 Dec",focus:"Sand and strength",
+        t:"Warm-up C and strength C. Nothing else.",
+        s:"Barefoot running on soft sand, 10 to 15 minutes easy, or skip it if nippers has covered the week.",
+        note:"Soft sand loads the calf and foot in a way grass does not. It is a real stimulus, not a compromise."},
+      {n:17,tue:"22 Dec",sat:"26 Dec",focus:"Off, Christmas",
+        t:"Off.",
+        s:"Off.",
+        note:"Fully off. Written into the plan so it is a decision, not a slip."},
+      {n:18,tue:"29 Dec",sat:"2 Jan",focus:"Off or optional",
+        t:"Optional single session: warm-up C and strength C.",
+        s:"Off.",
+        note:""},
+      {n:19,tue:"5 Jan",sat:"9 Jan",focus:"Restart",
+        t:"Warm-up C, strength C, <span class=\'rx\'>4 &times; 20 m easy at 80%.</span>",
+        s:"Warm-up C. <span class=\'rx\'>4 &times; 20 m.</span> Skills: weak foot, back to basics.",
+        note:"Ease back in. Two weeks off means the first hard sprint session is where hamstrings go."},
+      {n:20,tue:"12 Jan",sat:"16 Jan",focus:"Build back",
+        t:"Warm-up C, strength C, <span class=\'rx\'>6 &times; 20 m at 90%.</span>",
+        s:"Warm-up C. <span class=\'rx\'>6 &times; 20 m.</span> Skills: her choice, then landing and cutting technique refresher.",
+        note:"Last easy week. Sharpening starts next Tuesday and the intensity steps up properly."}
+    ]
+  },
+  {
+    idx:"Block 4",
+    name:"Sharpen",
+    when:"19 Jan to 7 Mar 2027 / weeks 21 to 27",
+    aim:"Selection is a measurement problem. Academy and rep assessments weight standardised testing heavily, so this block rehearses the test battery and puts her skills under the kind of pressure a selector actually watches for. Confirm the specific tests for her target program before week 21 and swap them in.",
+    weeks:[
+      {n:21,tue:"19 Jan",sat:"23 Jan",focus:"Test rehearsal one",
+        t:"Warm-up C. Run the full test battery cold: 20 m sprint, agility run, running vertical jump, endurance run. Record everything.",
+        s:"Warm-up C. Strength C. Easy skills.",
+        note:"The point is not the score. It is that trial day is not the first time she has done these under pressure."},
+      {n:22,tue:"26 Jan",sat:"30 Jan",focus:"First five metres",
+        t:"Warm-up C. <span class='rx'>8 &times; 10 m starts, full recovery.</span> Strength C.",
+        s:"Warm-up C. <span class='rx'>8 &times; 10 m.</span> Skills: two minutes of continuous kicking against the clock, count the hits.",
+        note:"Twenty metre test times are won in the first five. Start position and first three steps are trainable in a fortnight."},
+      {n:23,tue:"2 Feb",sat:"6 Feb",focus:"Start from anywhere",
+        t:"Warm-up C. <span class='rx'>6 &times; 20 m from standing, lying and rolling starts.</span> Strength C.",
+        s:"Warm-up C. <span class='rx'>6 &times; 20 m.</span> Skills: aerial contest, launch off one leg, take it at the highest point, land athletic.",
+        note:""},
+      {n:24,tue:"9 Feb",sat:"13 Feb",focus:"Top-end speed back",
+        t:"Warm-up C. <span class='rx'>Flying 20 m &times; 6, full recovery.</span> Strength C.",
+        s:"Warm-up C. <span class='rx'>Flying 20 m &times; 4.</span> Skills: ground ball into handball with a partner applying pressure.",
+        note:""},
+      {n:25,tue:"16 Feb",sat:"20 Feb",focus:"Test rehearsal two",
+        t:"Warm-up C. Full test battery again. Compare to week 21 and to the week 5 baseline.",
+        s:"Warm-up C. Strength C. Skills, light.",
+        note:"Three data points across five months. If the sprint has not moved, that is worth knowing now rather than on trial day."},
+      {n:26,tue:"23 Feb",sat:"27 Feb",focus:"Decisions under pressure",
+        t:"Warm-up C. <span class='rx'>5 &times; 20 m.</span> Strength C.",
+        s:"Small-sided game, 3 v 3 with mates, 20 minutes. Nothing coached during it.",
+        note:"Selectors watch what she does when she gets the ball, not how she looks in a line drill. Game sense needs a game."},
+      {n:27,tue:"2 Mar",sat:"6 Mar",focus:"Match-day rehearsal",
+        t:"Warm-up C. <span class='rx'>5 &times; 20 m sharp.</span> Strength C.",
+        s:"Run the exact warm-up she will use on trial day, timed, start to finish. Then skills she is confident in.",
+        note:"On match day the manual says warm-up only, 10 minutes, no strength work. Rehearse that version so it is automatic."}
+    ]
+  },
+  {
+    idx:"Block 5",
+    name:"Trials and handover",
+    when:"9 Mar to 3 Apr 2027 / weeks 28 to 31",
+    aim:"Volume comes down, intensity stays. Once club preseason starts, these sessions get absorbed rather than added to. By early April the Prep-to-Play warm-up should belong to her team, not to your Tuesday nights.",
+    weeks:[
+      {n:28,tue:"9 Mar",sat:"13 Mar",focus:"Taper",
+        t:"Warm-up C. <span class='rx'>4 &times; 20 m.</span> Skills she enjoys. No strength this week if trials are close.",
+        s:"Light. Warm-up and kick to kick only.",
+        note:"Nothing new gets learned this fortnight. The work is done."},
+      {n:29,tue:"16 Mar",sat:"20 Mar",focus:"Trial period",
+        t:"Prep-to-Play warm-up before every trial or match, 10 minutes, the full 8 activities.",
+        s:"No extra training on trial days. Recovery: walk, swim, sleep.",
+        note:"Whatever happens, the plan for after was agreed in advance. Hold to it."},
+      {n:30,tue:"23 Mar",sat:"27 Mar",focus:"Club preseason absorbs it",
+        t:"If club training is twice a week, home sessions stop. If once, keep one strength session.",
+        s:"Off or club training.",
+        note:"This is the rule that stops a good five months turning into an overuse injury in April."},
+      {n:31,tue:"30 Mar",sat:"3 Apr",focus:"Hand it over",
+        t:"Take the warm-up and strength posters to her coach. Point them at the free La Trobe workshop for the club.",
+        s:"Review the year together: the three test dates, what moved, what she wants next.",
+        note:"Best outcome from all of this is not selection. It is that her whole team warms up properly next season and she knows why."}
+    ]
+  }
+];
+/* ---------------------------------------------------------------
+   One Lap — off-season tracker. Everything lives in localStorage
+   on this device. Nothing is transmitted.
+----------------------------------------------------------------*/
+var KEY = "onelap.v1";
+var MAX_PROFILES = 5;
+var START = new Date(2026, 8, 1);          // Tue 1 Sep 2026
+var COLOURS = ["#FF6A13","#FFC93C","#4FC3F7","#FF7AB6","#8BE28E"];
+
+var S = { v:1, activeId:null, profiles:{}, data:{} };
+
+/* ---------- storage ---------- */
+function load(){
+  try{
+    var raw = localStorage.getItem(KEY);
+    if(raw) S = JSON.parse(raw);
+  }catch(e){ /* private mode or blocked: run in memory */ }
+  if(!S.profiles) S.profiles = {};
+  if(!S.data) S.data = {};
+}
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch(e){ toast("Could not save on this phone"); }
+}
+function me(){ return S.profiles[S.activeId]; }
+function mine(){
+  if(!S.data[S.activeId]) S.data[S.activeId] = { sessions:{}, tests:[], heights:[] };
+  var d = S.data[S.activeId];
+  if(!d.sessions) d.sessions = {};
+  if(!d.tests) d.tests = [];
+  if(!d.heights) d.heights = [];
+  return d;
+}
+
+/* ---------- helpers ---------- */
+function $(s){ return document.querySelector(s); }
+function el(tag, cls, html){
+  var n = document.createElement(tag);
+  if(cls) n.className = cls;
+  if(html != null) n.innerHTML = html;
+  return n;
+}
+function toast(msg){
+  var t = $("#toast");
+  t.textContent = msg; t.classList.add("on");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(function(){ t.classList.remove("on"); }, 1900);
+}
+function weekNow(){
+  var diff = Math.floor((Date.now() - START.getTime()) / 604800000) + 1;
+  return Math.max(1, Math.min(31, diff));
+}
+function allWeeks(){
+  var out = [];
+  BLOCKS.forEach(function(b){ b.weeks.forEach(function(w){ w._block = b; out.push(w); }); });
+  return out;
+}
+function weekBy(n){
+  var f = allWeeks().filter(function(w){ return w.n === n; });
+  return f[0];
+}
+function today(){
+  var d = new Date();
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function prettyDate(iso){
+  var p = iso.split("-");
+  var M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  return Number(p[2]) + " " + M[Number(p[1])-1] + " " + p[0].slice(2);
+}
+
+/* volume adjustment: younger players and players already training at a
+   club get the same session with less running and jumping in it. This is
+   a coaching judgement, not a validated dose. */
+function reduced(){
+  var m = me(); if(!m) return false;
+  return m.age === "u12" || m.club === "two";
+}
+function adjustText(){
+  var m = me();
+  if(m.club === "two") return "You are already training twice a week at your club. Do the warm-up, the landing work and the strength. Halve the sprint reps and skip the extra jumping. Club sessions come first.";
+  return "You are on the lighter version. Do the whole session, but halve the sprint reps written above and stop the jumping and hopping the moment it stops feeling springy.";
+}
+
+/* ---------- the lap ---------- */
+function buildLap(){
+  var cx = 172, cy = 124, rx = 150, ry = 104;
+  var pts = [], i, t, L = [0], total = 0, px, py, N = 1440;
+  for(i = 0; i <= N; i++){
+    t = (i / N) * Math.PI * 2 - Math.PI / 2;
+    px = cx + rx * Math.cos(t); py = cy + ry * Math.sin(t);
+    pts.push([px, py]);
+    if(i > 0){
+      total += Math.hypot(px - pts[i-1][0], py - pts[i-1][1]);
+      L.push(total);
+    }
+  }
+  function at(frac){
+    var want = frac * total, lo = 0, hi = L.length - 1, mid;
+    while(lo < hi){ mid = (lo + hi) >> 1; if(L[mid] < want) lo = mid + 1; else hi = mid; }
+    return pts[lo];
+  }
+
+  var d = mine(), cw = weekNow();
+  var svg = '<svg viewBox="0 0 344 248" role="img" aria-label="Thirty-one weeks around the ground">';
+  svg += '<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="none" stroke="rgba(242,239,228,.14)" stroke-width="1.4"/>';
+  svg += '<rect x="'+(cx-26)+'" y="'+(cy-26)+'" width="52" height="52" fill="none" stroke="rgba(242,239,228,.07)" stroke-width="1"/>';
+  // start / finish line at the top
+  svg += '<line x1="'+cx+'" y1="'+(cy-ry-7)+'" x2="'+cx+'" y2="'+(cy-ry+7)+'" stroke="rgba(242,239,228,.45)" stroke-width="1.4"/>';
+
+  var idx = 0;
+  BLOCKS.forEach(function(b, bi){
+    if(bi > 0){
+      var p = at(idx / 62);
+      var ang = Math.atan2((p[1]-cy)/ry, (p[0]-cx)/rx);
+      var ix = cx + (rx-7)*Math.cos(ang), iy = cy + (ry-7)*Math.sin(ang);
+      var ox = cx + (rx+7)*Math.cos(ang), oy = cy + (ry+7)*Math.sin(ang);
+      svg += '<line x1="'+ix.toFixed(1)+'" y1="'+iy.toFixed(1)+'" x2="'+ox.toFixed(1)+'" y2="'+oy.toFixed(1)+'" stroke="rgba(242,239,228,.30)" stroke-width="1"/>';
+    }
+    b.weeks.forEach(function(w){
+      ["t","s"].forEach(function(sfx){
+        var p = at((idx + 0.5) / 62);
+        var k = "w" + w.n + sfx;
+        var rec = d.sessions[k];
+        var fill = rec ? (rec.short ? "#C9A227" : me().colour) : "rgba(242,239,228,.16)";
+        var r = rec ? 4.6 : 3.4;
+        if(w.n === cw && !rec){
+          svg += '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="7" fill="none" stroke="'+me().colour+'" stroke-width="1.2" opacity=".55"/>';
+        }
+        svg += '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="'+r+'" fill="'+fill+'"/>';
+        svg += '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="8.5" fill="transparent" data-jump="'+w.n+'" style="cursor:pointer"/>';
+        idx++;
+      });
+    });
+  });
+  svg += '</svg>';
+
+  var wk = weekBy(cw);
+  var centre = '<div class="lap-centre">'
+    + '<div class="wknum">' + String(cw).padStart(2,"0") + '</div>'
+    + '<div class="wkof">Week of 31</div>'
+    + '<div class="blockname">' + wk._block.name + '</div>'
+    + '</div>';
+  $("#lap").innerHTML = svg + centre;
+}
+
+/* ---------- home ---------- */
+function sessionCard(w, sfx){
+  var d = mine(), k = "w" + w.n + sfx, rec = d.sessions[k];
+  var card = el("div", "card" + (rec ? " done" : ""));
+  var dayLabel = sfx === "t" ? "Tue " + w.tue : "Sat " + w.sat;
+
+  var top = el("div", "card-top");
+  top.appendChild(el("div", "day", dayLabel));
+  top.appendChild(el("div", "spacer"));
+  var btn = el("button", "cone");
+  btn.type = "button";
+  btn.setAttribute("aria-pressed", rec ? "true" : "false");
+  btn.setAttribute("aria-label", (rec ? "Undo " : "Tick off ") + dayLabel);
+  btn.innerHTML = '<svg viewBox="0 0 100 100"><path class="fill" d="M50 12 L82 78 L18 78 Z" stroke-linejoin="round"/></svg>';
+  btn.addEventListener("click", function(){ tick(k); });
+  top.appendChild(btn);
+  card.appendChild(top);
+
+  card.appendChild(el("div", "rx-body", sfx === "t" ? w.t : w.s));
+
+  if(reduced() && !/^Off\.?$/.test((sfx === "t" ? w.t : w.s).trim())){
+    card.appendChild(el("div", "adjust", adjustText()));
+  }
+
+  var sb = el("button", "short" + (rec && rec.short ? " on" : ""));
+  sb.type = "button";
+  sb.textContent = rec && rec.short ? "Counted as a short session" : "Short session? Still counts";
+  sb.addEventListener("click", function(){
+    var r = mine().sessions[k];
+    if(!r){ mine().sessions[k] = { d:1, short:1, ts:Date.now() }; }
+    else { r.short = r.short ? 0 : 1; }
+    save(); renderHome(); if(!r) toast("Ticked. Short counts.");
+  });
+  card.appendChild(sb);
+  return card;
+}
+
+function tick(k){
+  var d = mine();
+  if(d.sessions[k]) delete d.sessions[k];
+  else { d.sessions[k] = { d:1, short:0, ts:Date.now() }; toast("Ticked"); }
+  save(); renderHome();
+}
+
+function bestOf(arr, field, dir){
+  var v = arr.map(function(x){ return x[field]; }).filter(function(x){ return typeof x === "number" && !isNaN(x); });
+  if(!v.length) return null;
+  return dir === "low" ? Math.min.apply(null, v) : Math.max.apply(null, v);
+}
+function pbCount(arr, field, dir){
+  var best = null, n = 0;
+  arr.forEach(function(x){
+    var v = x[field];
+    if(typeof v !== "number" || isNaN(v)) return;
+    if(best === null){ best = v; n = 1; return; }
+    if(dir === "low" ? v < best : v > best){ best = v; n++; }
+  });
+  return n;
+}
+function statRow(name, val, unit, delta, pbs){
+  var r = el("div", "statrow");
+  r.appendChild(el("div", "nm", name));
+  var v = el("div", "val", val === null ? "—" : val + '<span class="unit">' + unit + "</span>");
+  r.appendChild(v);
+  if(pbs > 1){
+    var p = el("div", "pips");
+    for(var i = 0; i < Math.min(pbs - 1, 5); i++) p.appendChild(el("span", "pip"));
+    r.appendChild(p);
+  }
+  r.appendChild(el("div", "delta" + (delta ? "" : " flat"), delta || "—"));
+  return r;
+}
+function renderStats(){
+  var d = mine(), t = d.tests, host = $("#h-stats");
+  host.innerHTML = "";
+  var first = t[0] || null;
+
+  var sp = bestOf(t, "sprint", "low");
+  var spD = (first && sp !== null && typeof first.sprint === "number" && first.sprint > sp)
+    ? "−" + (first.sprint - sp).toFixed(2) + "s" : "";
+  host.appendChild(statRow("Speed / 20 m", sp === null ? null : sp.toFixed(2), "s", spD, pbCount(t, "sprint", "low")));
+
+  var jp = bestOf(t, "jump", "high");
+  var jpD = (first && jp !== null && typeof first.jump === "number" && jp > first.jump)
+    ? "+" + (jp - first.jump) + "cm" : "";
+  host.appendChild(statRow("Spring / jump", jp, "cm", jpD, pbCount(t, "jump", "high")));
+
+  var kk = bestOf(t, "kicks", "high");
+  var kkD = (first && kk !== null && typeof first.kicks === "number" && kk > first.kicks)
+    ? "+" + (kk - first.kicks) : "";
+  host.appendChild(statRow("Weak foot / 20", kk, "", kkD, pbCount(t, "kicks", "high")));
+
+  var done = Object.keys(d.sessions).length;
+  host.appendChild(statRow("Sessions ticked", done, "", "", 0));
+}
+
+function renderHome(){
+  var cw = weekNow(), w = weekBy(cw);
+  buildLap();
+  $("#h-focus").textContent = w.focus;
+  $("#h-when").textContent = w._block.idx + " · " + w._block.name;
+  var host = $("#h-sessions");
+  host.innerHTML = "";
+  host.appendChild(sessionCard(w, "t"));
+  host.appendChild(sessionCard(w, "s"));
+  $("#h-note").innerHTML = w.note ? '<div class="note">' + w.note + "</div>" : "";
+  renderStats();
+  $("#me-name").textContent = me().name;
+  $("#me-dot").style.background = me().colour;
+  document.documentElement.style.setProperty("--cone", me().colour);
+}
+
+/* ---------- all 31 ---------- */
+function renderWeeks(){
+  var host = $("#weeks-list"), d = mine(), cw = weekNow();
+  host.innerHTML = "";
+  BLOCKS.forEach(function(b){
+    host.appendChild(el("div", "eyebrow", b.idx + " · " + b.name));
+    host.appendChild(el("p", "small", b.when));
+    b.weeks.forEach(function(w){
+      var done = (d.sessions["w"+w.n+"t"] ? 1 : 0) + (d.sessions["w"+w.n+"s"] ? 1 : 0);
+      var row = el("button", "card");
+      row.type = "button";
+      row.style.cssText = "display:block;width:100%;text-align:left;margin-top:10px" + (w.n === cw ? ";border-color:" + me().colour : "");
+      row.innerHTML = '<div class="card-top"><div class="day">Week ' + String(w.n).padStart(2,"0") + '</div>'
+        + '<div class="spacer"></div><div class="day" style="color:' + (done === 2 ? me().colour : "var(--chalk-38)") + '">' + done + " / 2</div></div>"
+        + '<div style="font-family:var(--display);font-size:18px;margin-top:6px">' + w.focus + "</div>"
+        + '<div class="small" style="margin-top:3px">' + w.tue + " · " + w.sat + "</div>";
+      row.addEventListener("click", function(){ openWeek(w.n); });
+      host.appendChild(row);
+    });
+  });
+}
+function openWeek(n){
+  var w = weekBy(n), d = mine();
+  var body = $("#sheet-body");
+  body.innerHTML = '<div class="eyebrow">Week ' + String(n).padStart(2,"0") + " · " + w._block.name + '</div>'
+    + '<h2 style="font-size:26px;margin-top:8px">' + w.focus + "</h2>";
+  var host = el("div", "sessions");
+  host.appendChild(sessionCard(w, "t"));
+  host.appendChild(sessionCard(w, "s"));
+  body.appendChild(host);
+  if(w.note) body.appendChild(el("div", "note", w.note));
+  var close = el("button", "btn ghost", "Close");
+  close.style.marginTop = "22px";
+  close.addEventListener("click", closeSheet);
+  body.appendChild(close);
+  $("#sheet").classList.add("on");
+}
+function closeSheet(){ $("#sheet").classList.remove("on"); renderHome(); renderWeeks(); renderNumbers(); }
+
+/* ---------- numbers ---------- */
+function renderNumbers(){
+  var d = mine(), host = $("#numbers-body");
+  host.innerHTML = "";
+  host.appendChild(el("div", "eyebrow", "Test battery"));
+  host.appendChild(el("p", "small", "Weeks 5, 14, 21 and 25 are test weeks. Same three tests every time so the numbers mean something. Run them fresh, not at the end of a session."));
+
+  var f = el("div", "card");
+  f.style.marginTop = "16px";
+  f.innerHTML = '<label for="n-sprint">20 m sprint, best of three (seconds)</label>'
+    + '<input type="number" step="0.01" inputmode="decimal" id="n-sprint" placeholder="4.05">'
+    + '<label for="n-jump">Running vertical jump (cm)</label>'
+    + '<input type="number" step="1" inputmode="numeric" id="n-jump" placeholder="38">'
+    + '<label for="n-kicks">Weak-foot kicks on target, out of 20</label>'
+    + '<input type="number" step="1" inputmode="numeric" id="n-kicks" placeholder="12">';
+  var add = el("button", "btn", "Save today's numbers");
+  add.style.marginTop = "18px";
+  add.addEventListener("click", function(){
+    var e = { date: today() };
+    var a = parseFloat($("#n-sprint").value), b = parseFloat($("#n-jump").value), c = parseFloat($("#n-kicks").value);
+    if(!isNaN(a)) e.sprint = a;
+    if(!isNaN(b)) e.jump = b;
+    if(!isNaN(c)) e.kicks = c;
+    if(e.sprint === undefined && e.jump === undefined && e.kicks === undefined){ toast("Nothing to save yet"); return; }
+    mine().tests.push(e); save(); renderNumbers(); renderHome(); toast("Saved");
+  });
+  f.appendChild(add);
+  host.appendChild(f);
+
+  if(d.tests.length){
+    host.appendChild(el("div", "eyebrow", "History"));
+    var wrapT = el("div");
+    wrapT.style.marginTop = "6px";
+    d.tests.slice().reverse().forEach(function(t){
+      var r = el("div", "statrow");
+      r.appendChild(el("div", "nm", prettyDate(t.date)));
+      r.appendChild(el("div", "val",
+        (t.sprint !== undefined ? t.sprint.toFixed(2) + '<span class="unit">s</span> ' : "") +
+        (t.jump !== undefined ? t.jump + '<span class="unit">cm</span> ' : "") +
+        (t.kicks !== undefined ? t.kicks + '<span class="unit">/20</span>' : "")));
+      wrapT.appendChild(r);
+    });
+    host.appendChild(wrapT);
+  }
+
+  host.appendChild(el("div", "hr"));
+  host.appendChild(el("div", "eyebrow", "Height, first of the month"));
+  host.appendChild(el("p", "small", "Growing fast makes landing and turning temporarily harder and loads the knee and heel. Measuring it is how you catch that before it becomes a sore knee."));
+  var hf = el("div", "card");
+  hf.style.marginTop = "16px";
+  hf.innerHTML = '<label for="n-height">Height (cm)</label><input type="number" step="0.1" inputmode="decimal" id="n-height" placeholder="152.5">';
+  var hb = el("button", "btn ghost", "Save height");
+  hb.style.marginTop = "16px";
+  hb.addEventListener("click", function(){
+    var v = parseFloat($("#n-height").value);
+    if(isNaN(v)){ toast("Enter a height first"); return; }
+    mine().heights.push({ date: today(), cm: v });
+    save(); renderNumbers(); toast("Saved");
+  });
+  hf.appendChild(hb);
+  host.appendChild(hf);
+
+  if(d.heights.length){
+    var hs = d.heights.slice().sort(function(a,b){ return a.date < b.date ? -1 : 1; });
+    var last = hs[hs.length-1], prev = hs[hs.length-2];
+    if(prev && (last.cm - prev.cm) >= 1.0){
+      host.appendChild(el("div", "warnbox",
+        "<b>Up " + (last.cm - prev.cm).toFixed(1) + " cm since " + prettyDate(prev.date) + ".</b> "
+        + "That is a fast month. The plan says cut the jumping, hopping and bounding for the next fortnight and keep everything else. Do not push through knee or heel soreness this month."));
+    }
+    var wrapH = el("div");
+    wrapH.style.marginTop = "12px";
+    hs.slice().reverse().forEach(function(h, i, arr){
+      var r = el("div", "statrow");
+      r.appendChild(el("div", "nm", prettyDate(h.date)));
+      r.appendChild(el("div", "val", h.cm.toFixed(1) + '<span class="unit">cm</span>'));
+      var nx = arr[i+1];
+      r.appendChild(el("div", "delta" + (nx && (h.cm - nx.cm) > 0 ? "" : " flat"),
+        nx ? (h.cm - nx.cm >= 0 ? "+" : "") + (h.cm - nx.cm).toFixed(1) : "—"));
+      wrapH.appendChild(r);
+    });
+    host.appendChild(wrapH);
+  }
+}
+
+/* ---------- manual ---------- */
+var SESSION_SHAPE = [
+  ["0 to 10 min","Dynamic warm-up","All 8 Prep-to-Play activities. Deceleration, change of direction, mobility, jump and land, jump and land with contact, sprinting, balance, contact. Choose A, B or C for each."],
+  ["10 to 20 min","Land and cut","Coached, low volume, high quality. Land in athletic stance, knees in line with hips, short quick steps, outside leg plants and pushes off. This is the ACL block."],
+  ["20 to 33 min","Speed","While fresh, never at the end. Short reps, full recovery, quality over count. Stop the block the moment times drop off."],
+  ["33 to 45 min","Strength","Three Prep-to-Play exercises: one lower limb, one hamstring or glute, one core or hip. Bodyweight and partner-assisted only."],
+  ["45 to 57 min","Skills","Weak side first while you are still sharp. Then the week's contest skill: ground balls, tackling, receiving a tackle, aerial contests."],
+  ["57 to 60 min","Log and stretch","Tick the session off yourself and write the numbers down. Static stretching goes here if you want it, never before the session."]
+];
+var RULES = [
+  ["Sixty minutes, hard stop.","Two sessions a week is the deal, not the starting point. When club preseason begins, home sessions drop to one, they do not stack on top."],
+  ["Speed goes first, stretching goes last.","Sprinting fatigued teaches slow mechanics. Static stretching before explosive work blunts power output."],
+  ["Aim for option C, use A and B for variety or soreness.","Straight from the Prep-to-Play manual. Do not skip ahead to C before the technique is clean."],
+  ["Soreness 24 to 48 hours after strength work is expected.","The manual says so explicitly. Pain in the knee, shinbone or heel that lasts past three days is not soreness. Stop the jumping and hopping and see a physio."],
+  ["Measure height on the first of every month.","Fast growth means temporarily worse coordination and higher risk at the knee and heel. After a big month, cut the jump, hop and bound volume for a fortnight. Do not push through it."],
+  ["Bad day clause.","Sick, flat, or a day where nothing is landing: the session becomes ten minutes of kick to kick and it counts as done. Ticking the cone matters more than the content."],
+  ["You run the stopwatch and the log.","Not a parent. Visible numbers you own is the whole point."]
+];
+var EVIDENCE = [
+  ["strong","Strong","Prep-to-Play reduces injury in women's and girls' Australian football. Patterson and colleagues ran a stepped-wedge cluster randomised trial across roughly 2,500 players from 165 under-16, under-18 and senior women's teams in Victoria, 2021 to 2022, published in the British Journal of Sports Medicine."],
+  ["mid","Uncertain under 14","The AFL's own player manual says the program was evaluated in players aged 14 and older, and that the effects are uncertain for other age groups. The age-7-and-up evidence comes from similar programs in other sports, mainly FIFA 11+. Applying it younger is sound reasoning, not direct evidence."],
+  ["strong","Strong","The problem is real. The manual reports AFLW players had 9.2 times the ACL injury risk of AFL men in the first two seasons, that 70 to 80 percent of those ACL injuries were non-contact, occurring while decelerating, changing direction or landing on one leg, and that 70 to 80 percent of head injuries happened in tackles, ground balls or aerial contests."],
+  ["strong","Strong","Timelines from the manual: movement quality improves in 3 to 4 weeks, muscle strength takes 6 to 8 weeks, based on 2 to 3 sessions per week. The five blocks are built to those numbers."],
+  ["thin","Extrapolated","The sprint prescriptions. There is no good published dosing research for sprint training in girls this age. Rep distances, recovery and volumes come from general youth speed development practice and adult sprint literature. Treat them as a sensible starting point, not a protocol."],
+  ["thin","Thin","The lighter-version adjustments in this app for younger players and players already training at a club. That is a coaching judgement, not a tested dose."]
+];
+var LINKS = [
+  ["Prep-to-Play hub","play.afl/coach/resources/prep-play","https://play.afl/coach/resources/prep-play"],
+  ["Player manual, PDF","All exercises, cues and good vs poor technique photos","https://play.afl/sites/default/files/2023-10/AFLW%20Prep%20to%20Play%20-%20Player%20Manual.pdf"],
+  ["Coaches manual, PDF","Coaching version with delivery notes","https://play.afl/sites/default/files/2026-02/ICL_GD_2023_93558_Prep%20to%20Play_Coaches%20Manual_D1.pdf"],
+  ["Warm-up poster, PDF","One page, take it to the oval","https://play.afl/sites/default/files/2023-10/AFLW%20Prep%20to%20Play%20-%20Dynamic%20Warm%20Up%20Program%20%28Poster%29.pdf"],
+  ["Strength poster, PDF","The A, B and C grid","https://play.afl/sites/default/files/2023-10/AFLW%20Prep%20to%20Play%20-%20Strength%20Program%20%28Poster%29.pdf"],
+  ["Technique videos","AFL Coach Skills Series","https://play.afl/learning-resource/coaches/skills-series"],
+  ["Contest drills, PDF","AFL Tackle Curriculum","https://play.afl/sites/default/files/2024-12/AFL%20Coaching%20Tackle%20Curriculum.pdf"],
+  ["Session ideas, PDF","AFL Youth Coaching Curriculum","https://play.afl/sites/default/files/2024-03/Youth_Coaching_Curriculum_March24.pdf"],
+  ["Free club workshop","La Trobe Prep-to-Play workshops","https://hersport.latrobe.edu.au/resources/prep-to-play-workshops"],
+  ["Youth loading","AIS position statement on sport specialisation","https://www.ausport.gov.au/ais/position_statements/sport-specialisation-in-young-athletes"]
+];
+function renderManual(){
+  var host = $("#manual-body");
+  if(host.dataset.built) return;
+  host.dataset.built = "1";
+  host.appendChild(el("div", "eyebrow", "The session, every time"));
+  host.appendChild(el("p", "tagline", "Same six blocks, Tuesday and Saturday. Only the contents change."));
+  var dl = el("dl");
+  SESSION_SHAPE.forEach(function(r){
+    dl.appendChild(el("dt", null, r[0] + " · " + r[1]));
+    dl.appendChild(el("dd", null, r[2]));
+  });
+  host.appendChild(dl);
+
+  host.appendChild(el("div", "hr"));
+  host.appendChild(el("div", "eyebrow", "Seven rules that do not move"));
+  var dl2 = el("dl");
+  RULES.forEach(function(r){
+    dl2.appendChild(el("dt", null, r[0]));
+    dl2.appendChild(el("dd", null, r[1]));
+  });
+  host.appendChild(dl2);
+
+  host.appendChild(el("div", "hr"));
+  host.appendChild(el("div", "eyebrow", "What the evidence actually says"));
+  host.appendChild(el("p", "tagline", "So you know which parts to hold loosely."));
+  EVIDENCE.forEach(function(e){
+    var row = el("div", "ev");
+    row.appendChild(el("span", "lvl " + e[0], e[1]));
+    row.appendChild(el("p", null, e[2]));
+    host.appendChild(row);
+  });
+
+  host.appendChild(el("div", "hr"));
+  host.appendChild(el("div", "eyebrow", "Sources"));
+  var lk = el("div", "links");
+  lk.style.marginTop = "10px";
+  LINKS.forEach(function(l){
+    var a = el("a", null, l[0] + "<span>" + l[1] + "</span>");
+    a.href = l[2]; a.target = "_blank"; a.rel = "noopener";
+    lk.appendChild(a);
+  });
+  host.appendChild(lk);
+  host.appendChild(el("p", "small", "Built from the AFL and La Trobe University Prep-to-Play manuals, the AFL Youth Coaching Curriculum and Tackle Curriculum, and the AIS position statement on sport specialisation. Not medical advice. Pain that lasts means a physiotherapist, not a workaround."));
+}
+
+/* ---------- settings ---------- */
+function openSettings(){
+  var body = $("#sheet-body");
+  body.innerHTML = '<div class="eyebrow">Settings</div><h2 style="font-size:26px;margin-top:8px">' + me().name + "</h2>";
+
+  var ids = Object.keys(S.profiles);
+  if(ids.length > 1){
+    body.appendChild(el("div", "eyebrow", "Switch player"));
+    var seg = el("div", "seg");
+    ids.forEach(function(id){
+      var b = el("button", S.activeId === id ? "on" : "", S.profiles[id].name);
+      b.type = "button";
+      b.addEventListener("click", function(){ S.activeId = id; save(); closeSheet(); toast("Now " + S.profiles[id].name); });
+      seg.appendChild(b);
+    });
+    body.appendChild(seg);
+  }
+
+  if(ids.length < MAX_PROFILES){
+    var addBtn = el("button", "btn ghost", "Add another player on this phone");
+    addBtn.style.marginTop = "18px";
+    addBtn.addEventListener("click", function(){
+      closeSheet();
+      $("#app").style.display = "none";
+      $("#gate").classList.add("on");
+      $("#g-name").value = "";
+      gate.name = ""; gate.age = null; gate.club = null; gate.colour = COLOURS[ids.length % COLOURS.length];
+      paintGate();
+      window.scrollTo(0,0);
+    });
+    body.appendChild(addBtn);
+  }
+
+  body.appendChild(el("div", "hr"));
+  body.appendChild(el("div", "eyebrow", "Backup"));
+  body.appendChild(el("p", "small", "Phones lose things. Safari can also clear saved data if the app goes unopened for a while. Copy this code somewhere safe now and again, and paste it back in if anything disappears or you change phones."));
+  var ta = el("textarea");
+  ta.readOnly = true;
+  ta.value = exportCode();
+  ta.style.marginTop = "12px";
+  body.appendChild(ta);
+  var cp = el("button", "btn", "Copy backup code");
+  cp.style.marginTop = "12px";
+  cp.addEventListener("click", function(){
+    ta.select();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(ta.value).then(function(){ toast("Copied"); }, function(){ toast("Select and copy manually"); });
+    } else { try{ document.execCommand("copy"); toast("Copied"); }catch(e){ toast("Select and copy manually"); } }
+  });
+  body.appendChild(cp);
+  if(navigator.share){
+    var sh = el("button", "btn ghost", "Send backup somewhere");
+    sh.addEventListener("click", function(){ navigator.share({ title:"One Lap backup", text: ta.value }).catch(function(){}); });
+    body.appendChild(sh);
+  }
+  var rs = el("button", "btn ghost", "Restore from a code");
+  rs.addEventListener("click", function(){ closeSheet(); setTimeout(openRestore, 60); });
+  body.appendChild(rs);
+
+  body.appendChild(el("div", "hr"));
+  var del = el("button", "btn ghost", "Delete " + me().name + " from this phone");
+  del.style.color = "#FF9250";
+  del.addEventListener("click", function(){
+    if(!confirm("Delete " + me().name + "'s ticks and numbers from this phone? Make sure you have the backup code first.")) return;
+    delete S.data[S.activeId]; delete S.profiles[S.activeId];
+    var left = Object.keys(S.profiles);
+    S.activeId = left[0] || null;
+    save();
+    if(S.activeId){ closeSheet(); boot(); }
+    else location.reload();
+  });
+  body.appendChild(del);
+  body.appendChild(el("p", "small", "Nothing in this app is sent to a server. It all lives on this phone."));
+
+  var close = el("button", "btn ghost", "Close");
+  close.style.marginTop = "18px";
+  close.addEventListener("click", closeSheet);
+  body.appendChild(close);
+  $("#sheet").classList.add("on");
+}
+
+function exportCode(){
+  var payload = { p: me(), d: mine() };
+  return btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+}
+function openRestore(){
+  var body = $("#sheet-body");
+  body.innerHTML = '<div class="eyebrow">Restore</div><h2 style="font-size:26px;margin-top:8px">Paste your backup code</h2>';
+  var ta = el("textarea");
+  ta.placeholder = "Paste the long code here";
+  ta.style.marginTop = "14px";
+  body.appendChild(ta);
+  var go = el("button", "btn", "Restore");
+  go.style.marginTop = "14px";
+  go.addEventListener("click", function(){
+    var obj;
+    try{ obj = JSON.parse(decodeURIComponent(escape(atob(ta.value.trim())))); }
+    catch(e){ toast("That code did not read properly"); return; }
+    if(!obj || !obj.p || !obj.d){ toast("That code did not read properly"); return; }
+    var id = obj.p.id || ("p" + Date.now());
+    obj.p.id = id;
+    S.profiles[id] = obj.p; S.data[id] = obj.d; S.activeId = id;
+    save(); closeSheet(); boot(); toast("Restored " + obj.p.name);
+  });
+  body.appendChild(go);
+  var close = el("button", "btn ghost", "Cancel");
+  close.addEventListener("click", closeSheet);
+  body.appendChild(close);
+  $("#sheet").classList.add("on");
+}
+
+/* ---------- first run ---------- */
+var gate = { name:"", colour:COLOURS[0], age:null, club:null };
+function paintGate(){
+  var host = $("#g-cols");
+  host.innerHTML = "";
+  COLOURS.forEach(function(c){
+    var b = el("button", "sw" + (gate.colour === c ? " on" : ""));
+    b.type = "button";
+    b.style.background = c;
+    b.setAttribute("aria-label", "Cone colour");
+    b.addEventListener("click", function(){ gate.colour = c; paintGate(); });
+    host.appendChild(b);
+  });
+  ["age","club"].forEach(function(f){
+    $("#g-" + f).querySelectorAll("button").forEach(function(b){
+      b.classList.toggle("on", gate[f] === b.dataset.v);
+    });
+  });
+  $("#g-go").disabled = !(gate.name.trim() && gate.age && gate.club);
+  document.documentElement.style.setProperty("--cone", gate.colour);
+  $("#g-cancel").style.display = (S.activeId && S.profiles[S.activeId]) ? "block" : "none";
+}
+function wireGate(){
+  $("#g-name").addEventListener("input", function(e){ gate.name = e.target.value; paintGate(); });
+  ["age","club"].forEach(function(f){
+    $("#g-" + f).addEventListener("click", function(e){
+      var b = e.target.closest("button[data-v]");
+      if(!b) return;
+      gate[f] = b.dataset.v; paintGate();
+    });
+  });
+  $("#g-go").addEventListener("click", function(){
+    var id = "p" + Date.now();
+    S.profiles[id] = { id:id, name:gate.name.trim().slice(0,18), colour:gate.colour, age:gate.age, club:gate.club, created:today() };
+    S.data[id] = { sessions:{}, tests:[], heights:[] };
+    S.activeId = id;
+    save(); boot();
+  });
+  $("#g-restore").addEventListener("click", function(){ openRestore(); });
+  $("#g-cancel").addEventListener("click", function(){ boot(); });
+  paintGate();
+}
+
+/* ---------- boot ---------- */
+function showView(v){
+  ["home","weeks","numbers","manual"].forEach(function(k){
+    $("#v-" + k).classList.toggle("on", k === v);
+  });
+  document.querySelectorAll(".tab").forEach(function(t){ t.classList.toggle("on", t.dataset.v === v); });
+  if(v === "manual") renderManual();
+  if(v === "weeks") renderWeeks();
+  if(v === "numbers") renderNumbers();
+  window.scrollTo(0, 0);
+}
+function boot(){
+  if(!S.activeId || !S.profiles[S.activeId]){
+    $("#gate").classList.add("on");
+    $("#app").style.display = "none";
+    return;
+  }
+  $("#gate").classList.remove("on");
+  $("#app").style.display = "block";
+  renderHome();
+  showView("home");
+}
+
+document.addEventListener("click", function(e){
+  var j = e.target.closest("[data-jump]");
+  if(j){ openWeek(Number(j.dataset.jump)); return; }
+  var t = e.target.closest(".tab");
+  if(t){ showView(t.dataset.v); return; }
+  if(e.target.id === "sheet"){ closeSheet(); return; }
+});
+$("#btn-settings").addEventListener("click", openSettings);
+$("#btn-addnum").addEventListener("click", function(){ showView("numbers"); });
+
+load();
+wireGate();
+boot();
+
+</script>
+</body>
+</html>
